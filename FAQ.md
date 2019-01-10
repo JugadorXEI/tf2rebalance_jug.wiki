@@ -43,3 +43,4 @@
 "airblast_pushback_disabled"        - can not airblast players
 "airblast_destroy_projectile"        - destroys projectiles instead of reflecting. Exactly like heavy deflection.
 ```
+
